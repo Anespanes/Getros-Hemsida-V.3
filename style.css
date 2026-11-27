@@ -115,6 +115,14 @@ h4{
     text-decoration: underline;
 }
 
+.copyright{
+    text-align: center;
+}
+.top{
+    text-decoration: underline;
+    text-align: center;
+}
+
 
 
 
@@ -168,6 +176,14 @@ img {
     height: 100%;
     object-fit: cover;
 }
+
+
+
+
+
+
+
+
 
 
 
