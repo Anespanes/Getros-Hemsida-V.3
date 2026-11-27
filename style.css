@@ -1,0 +1,198 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+
+header,
+main,
+footer {
+    border: 1px solid black;
+    display: grid;
+}
+
+header {
+    background-color: firebrick;
+    padding: 3%;
+    display: block;
+}
+
+main {
+    min-height: 100vh;
+    padding: 3%;
+}
+
+footer {
+    background-color: firebrick;
+    display: block;
+
+}
+
+
+
+
+.menuButtons {
+    border: none;
+    background-color: transparent;
+    font-size: 3.5rem;
+
+}
+.headerdiv{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+}
+
+.headerdiv .menuButtons {
+    grid-column: 3;
+    justify-self: end;
+}
+
+
+
+
+
+
+.headernav {
+    border: 1px solid;
+    gap: 12px;
+    padding: 3%;
+    display: grid;
+    font-size: 125%;
+    
+}
+
+.hidden {
+    display: none;
+}
+
+
+
+
+
+
+nav{
+    
+}
+
+
+nav a {
+    display: grid;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: blue;
+
+}
+
+h1{
+    justify-self: center;
+    text-decoration: underline;
+    margin-bottom: 16px;
+}
+
+h2{
+    margin-bottom: 2px;
+}
+
+h4{
+    margin-bottom: 12px;
+}
+
+
+
+
+
+
+
+
+
+.Infoommeny{
+    border: 1px solid black;
+    padding: 3px;
+}
+
+
+
+
+
+
+
+
+.footerButtons {
+    border: none;
+    background-color: transparent;
+    font-size: 3rem;
+    display: grid;
+}
+
+.footertext {
+    border: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.imgBox {
+    aspect-ratio: 1/ 1;
+}
+
+.logo {
+    width: 100px;
+}
+
+.footer {
+    width: 100px;
+
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+.footertitle,
+.footerblock,
+.footertext {
+    border: 1px solid;
+    gap: 10px;
+    padding: 3%;
+    display: grid;
+    justify-items: end;
+}
+
+
+
+
+
+
