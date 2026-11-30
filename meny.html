@@ -45,151 +45,520 @@
     </header>
     <main>
         <h1>MENU</h1>
+
+        <div class="search">
+            <section>
+                <input onkeyup="handleKeyUp()" type="text" name="s" placeholder="Sök">
+
+                <span>Categories: </span>
+
+                <button onclick="contentSearch('grill')">Grill</button>
+                <button onclick="contentSearch('traditional')">Traditional Food</button>
+                <button onclick="contentSearch('pizza')">Pizza</button>
+                <button onclick="contentSearch('dessert')">Desserts</button>
+                <button onclick="contentSearch('drinks')">Drinks</button>
+                <button onclick="contentSearch('')">Show All</button>
+            </section>
+        </div>
+
+
+
         <div class="categorys">
-            <h3>CATOGERY: Beef</h3>
+            <h3>CATOGERY: Roštilj (Grill)</h3>
         </div>
+
+
+
 
         <div class="card">
             <div class="header">
-                <img src="Menu Bilder/Mali Cevapi.jpg" alt="">
+                <img src="Menu Bilder/Cevapi.png" alt="">
             </div>
 
-            <div class="content">
-                <h2>Lorem</h2>
+            <div class="content grill">
+                <h2>Ćevapi</h2>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipisicing elit. Earum, temporibus.
+                    Traditional Balkan grilled minced meat sausages, served with fresh onions and soft somun bread.
                 </p>
                 <p>168kr</p>
             </div>
         </div>
         <div class="card">
             <div class="header">
-                <img src="Menu Bilder/Mali Cevapi.jpg" alt="">
+                <img src="Menu Bilder/Pljeskavica.png" alt="">
             </div>
 
-            <div class="content">
-                <h2>Lorem</h2>
+            <div class="content grill">
+                <h2>Pljeskavica</h2>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipisicing elit. Earum, temporibus.
+                    A juicy Balkan-style grilled meat patty, seasoned with traditional spices and served with fresh
+                    bread.
                 </p>
                 <p>168kr</p>
             </div>
         </div>
         <div class="card">
             <div class="header">
-                <img src="Menu Bilder/Mali Cevapi.jpg" alt="">
+                <img src="Menu Bilder/Gurmanska Pljeskavica.png" alt="">
             </div>
 
-            <div class="content">
-                <h2>Lorem</h2>
+            <div class="content grill">
+                <h2>Gurmanska Pljeskavica</h2>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipisicing elit. Earum, temporibus.
+                    A rich grilled meat patty filled with cheese, bacon and flavorful spices.
                 </p>
                 <p>168kr</p>
             </div>
         </div>
         <div class="card">
             <div class="header">
-                <img src="Menu Bilder/Mali Cevapi.jpg" alt="">
+                <img src="Menu Bilder/Punjena Pljeskavica.png" alt="">
             </div>
 
-            <div class="content">
-                <h2>Lorem</h2>
+            <div class="content grill">
+                <h2>Punjena Pljeskavica</h2>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipisicing elit. Earum, temporibus.
+                    A delicious grilled meat patty stuffed with melted cheese for an extra creamy taste.
                 </p>
                 <p>168kr</p>
             </div>
         </div>
         <div class="card">
             <div class="header">
-                <img src="Menu Bilder/Mali Cevapi.jpg" alt="">
+                <img src="Menu Bilder/Ražnjići.png" alt="">
             </div>
 
-            <div class="content">
-                <h2>Lorem</h2>
+            <div class="content grill">
+                <h2>Ražnjići</h2>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipisicing elit. Earum, temporibus.
+                    Tender pieces of marinated meat grilled on skewers until perfectly golden.
                 </p>
                 <p>168kr</p>
             </div>
         </div>
         <div class="card">
             <div class="header">
-                <img src="Menu Bilder/Mali Cevapi.jpg" alt="">
+                <img src="Menu Bilder/Mešano Meso.png" alt="">
             </div>
 
-            <div class="content">
-                <h2>Lorem</h2>
+            <div class="content grill">
+                <h2>Mešano Meso</h2>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipisicing elit. Earum, temporibus.
+                    A delicious combination of grilled Balkan meats, served together for the ultimate barbecue
+                    experience.
+                </p>
+                <p>168kr</p>
+            </div>
+        </div>
+
+
+
+
+        <div class="categorys">
+            <h3>CATOGERY: Traditional Food</h3>
+        </div>
+
+
+
+
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Burek.png" alt="">
+            </div>
+
+            <div class="content traditional">
+                <h2>Burek</h2>
+                <p>
+                    Traditional flaky pastry filled with seasoned minced meat, baked until golden and crispy.
                 </p>
                 <p>168kr</p>
             </div>
         </div>
         <div class="card">
             <div class="header">
-                <img src="Menu Bilder/Mali Cevapi.jpg" alt="">
+                <img src="Menu Bilder/Sirnica.png" alt="">
             </div>
 
-            <div class="content">
-                <h2>Lorem</h2>
+            <div class="content traditional">
+                <h2>Sirnica</h2>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipisicing elit. Earum, temporibus.
+                    Homemade Balkan pastry filled with delicious creamy cheese.
                 </p>
                 <p>168kr</p>
             </div>
         </div>
         <div class="card">
             <div class="header">
-                <img src="Menu Bilder/Mali Cevapi.jpg" alt="">
+                <img src="Menu Bilder/Zeljanica.png" alt="">
             </div>
 
-            <div class="content">
-                <h2>Lorem</h2>
+            <div class="content traditional">
+                <h2>Zeljanica</h2>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipisicing elit. Earum, temporibus.
+                    Traditional pastry filled with spinach and cheese, wrapped in crispy golden layers.
                 </p>
                 <p>168kr</p>
             </div>
         </div>
         <div class="card">
             <div class="header">
-                <img src="Menu Bilder/Mali Cevapi.jpg" alt="">
+                <img src="Menu Bilder/Sarma.png" alt="">
             </div>
 
-            <div class="content">
-                <h2>Lorem</h2>
+            <div class="content traditional">
+                <h2>Sarma</h2>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipisicing elit. Earum, temporibus.
+                    Traditional cabbage rolls filled with seasoned minced meat and rice, slowly cooked in a rich sauce.
                 </p>
                 <p>168kr</p>
             </div>
         </div>
         <div class="card">
             <div class="header">
-                <img src="Menu Bilder/Mali Cevapi.jpg" alt="">
+                <img src="Menu Bilder/Punjene Pakrike.png" alt="">
             </div>
 
-            <div class="content">
-                <h2>Lorem</h2>
+            <div class="content traditional">
+                <h2>Punjene Paprike</h2>
                 <p>
-                    Lorem ipsum dolor sit amet, consectetur
-                    adipisicing elit. Earum, temporibus.
+                    Bell peppers stuffed with seasoned minced meat and rice, cooked in a flavorful sauce.
                 </p>
                 <p>168kr</p>
             </div>
         </div>
-        
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Gulas.png" alt="">
+            </div>
+
+            <div class="content traditional">
+                <h2>Gulaš</h2>
+                <p>
+                    A hearty traditional stew with tender meat, onions and rich spices.
+                </p>
+                <p>168kr</p>
+            </div>
+        </div>
+
+        <div class="categorys">
+            <h3>CATOGERY: Fast Food</h3>
+        </div>
+
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Hamburger.png" alt="">
+            </div>
+            <div class="content fastfood">
+                <h2>Hamburger</h2>
+                <p>A classic juicy beef burger served in a soft bun with fresh vegetables and sauce.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Cheeseburger.png" alt="">
+            </div>
+            <div class="content fastfood">
+                <h2>Cheeseburger</h2>
+                <p>A delicious beef burger topped with melted cheese, fresh lettuce and our favorite sauces.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Chicken Burger.png" alt="">
+            </div>
+            <div class="content fastfood">
+                <h2>Chicken Burger</h2>
+                <p>Crispy chicken served in a soft bun with fresh lettuce and creamy dressing.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="categorys">
+            <h3>CATOGERY: Piletina (Chicken)</h3>
+        </div>
+
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Pileci File.png" alt="">
+            </div>
+            <div class="content chicken">
+                <h2>Pileći File</h2>
+                <p>Juicy grilled chicken breast, seasoned with delicious spices.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Pohovana Piletina.png" alt="">
+            </div>
+            <div class="content chicken">
+                <h2>Pohovana Piletina</h2>
+                <p>Crispy breaded chicken fried until golden and served with your favorite sides.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Pileci Raznjici.png" alt="">
+            </div>
+            <div class="content chicken">
+                <h2>Pileći Ražnjići</h2>
+                <p>Tender marinated chicken pieces grilled on skewers.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Pileci Batak.png" alt="">
+            </div>
+            <div class="content chicken">
+                <h2>Pileći Batak</h2>
+                <p>Juicy chicken drumsticks seasoned with herbs and grilled to perfection.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+
+        <div class="categorys">
+            <h3>CATOGERY: Supe i Čorbe (Soups)</h3>
+        </div>
+
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Begova Corba.png" alt="">
+            </div>
+            <div class="content soups">
+                <h2>Begova Čorba</h2>
+                <p>Traditional Bosnian creamy soup with tender chicken, vegetables and rich flavors.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Teleca Corba.png" alt="">
+            </div>
+            <div class="content soups">
+                <h2>Teleća Čorba</h2>
+                <p>A comforting veal soup with vegetables and traditional spices.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Pileca Supa.png" alt="">
+            </div>
+            <div class="content soups">
+                <h2>Pileća Supa</h2>
+                <p>Homemade chicken soup with vegetables and a warm, comforting broth.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Pasulj Corba.png" alt="">
+            </div>
+            <div class="content soups">
+                <h2>Pasulj Čorba</h2>
+                <p>Traditional Balkan bean stew slowly cooked with flavorful spices.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+
+        <div class="categorys">
+            <h3>CATOGERY: Salate (Salads)</h3>
+        </div>
+
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Sopska Salata.png" alt="">
+            </div>
+            <div class="content salads">
+                <h2>Šopska Salata</h2>
+                <p>A refreshing Balkan salad with tomatoes, cucumbers, peppers and grated white cheese.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Srpska Salata.png" alt="">
+            </div>
+            <div class="content salads">
+                <h2>Srpska Salata</h2>
+                <p>A fresh combination of tomatoes, cucumbers, peppers and onions.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Kupus Salata.png" alt="">
+            </div>
+            <div class="content salads">
+                <h2>Kupus Salata</h2>
+                <p>Freshly shredded cabbage tossed with a light and refreshing dressing.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Urnebes Salata.png" alt="">
+            </div>
+            <div class="content salads">
+                <h2>Urnebes Salata</h2>
+                <p>A traditional spicy Balkan cheese spread made with cheese, peppers and seasoning.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+
+        <div class="categorys">
+            <h3>CATOGERY: Deserti (Desserts)</h3>
+        </div>
+
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Baklava.png" alt="">
+            </div>
+            <div class="content desserts">
+                <h2>Baklava</h2>
+                <p>Traditional sweet pastry layered with nuts and soaked in delicious syrup.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Tufahije.png" alt="">
+            </div>
+            <div class="content desserts">
+                <h2>Tufahije</h2>
+                <p>A traditional Balkan dessert made with poached apples filled with walnuts and topped with cream.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Hurmasice.png" alt="">
+            </div>
+            <div class="content desserts">
+                <h2>Hurmašice</h2>
+                <p>Soft traditional Balkan pastries soaked in sweet syrup.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Palacinke.png" alt="">
+            </div>
+            <div class="content desserts">
+                <h2>Palačinke</h2>
+                <p>Thin homemade pancakes served with your choice of chocolate, jam or other sweet fillings.</p>
+                <p>168kr</p>
+            </div>
+        </div>
+
+        <div class="categorys">
+            <h3>CATOGERY: Non-Alcoholic Beverages</h3>
+        </div>
+
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Cola.png" alt="">
+            </div>
+            <div class="content beverages">
+                <h2>Cola</h2>
+                <p>A refreshing, classic soft drink.</p>
+                <p>35kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Fanta.png" alt="">
+            </div>
+            <div class="content beverages">
+                <h2>Fanta</h2>
+                <p>A sparkling orange-flavored soft drink.</p>
+                <p>35kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Cockta.png" alt="">
+            </div>
+            <div class="content beverages">
+                <h2>Cockta</h2>
+                <p>A popular Balkan herbal soft drink.</p>
+                <p>35kr</p>
+            </div>
+        </div>
+
+        <div class="categorys">
+            <h3>CATOGERY: Alcoholic Beverages</h3>
+        </div>
+
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Rakija.png" alt="">
+            </div>
+            <div class="content beverages">
+                <h2>Rakija</h2>
+                <p>Traditional Balkan fruit brandy.</p>
+                <p>60kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Nektar Beer.png" alt="">
+            </div>
+            <div class="content beverages">
+                <h2>Nektar Beer</h2>
+                <p>A refreshing beer from Bosnia and Herzegovina.</p>
+                <p>55kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/House Wine.png" alt="">
+            </div>
+            <div class="content beverages">
+                <h2>House Wine</h2>
+                <p>Ask us which red or white wine is available.</p>
+                <p>65kr</p>
+            </div>
+        </div>
+
+        <div class="categorys">
+            <h3>CATOGERY: Coffee &amp; Hot Drinks</h3>
+        </div>
+
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Bosnian Coffee.png" alt="">
+            </div>
+            <div class="content beverages">
+                <h2>Bosnian Coffee</h2>
+                <p>Traditional coffee, served the Bosnian way.</p>
+                <p>35kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Espresso.png" alt="">
+            </div>
+            <div class="content beverages">
+                <h2>Espresso</h2>
+                <p>A rich, freshly brewed espresso.</p>
+                <p>30kr</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <img src="Menu Bilder/Tea.png" alt="">
+            </div>
+            <div class="content beverages">
+                <h2>Tea</h2>
+                <p>A comforting cup of tea.</p>
+                <p>30kr</p>
+            </div>
+        </div>
+
 
 
 
