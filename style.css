@@ -91,7 +91,31 @@ main .welcome{
 
 /* Search Funktion */
 
-.search{
+.searchmenu input{
+
+}
+
+.searchmenu{
+
+}
+
+.categoriesbutton{
+    text-align: center;
+    margin-bottom: 10px;
+}
+    
+
+.categoriesbutton button{
+    border: none;
+    background-color: transparent;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 1px;
+}
+
+.categoriesbutton button:focus{
+    text-decoration: underline;
+    
     
 }
 
@@ -150,17 +174,6 @@ h4{
     margin-bottom: 12px;
 }
 
-.afooter{
-    text-decoration: underline;
-}
-
-.copyright{
-    text-align: center;
-}
-.top{
-    text-decoration: underline;
-    text-align: center;
-}
 
 
 
@@ -259,11 +272,25 @@ p {
 /* Footer Text */
 
 
-.footertitle {
+.footertitle{
     display: grid;
+    grid-template-columns: repeat(3, 1fr);
     padding: 3%;
-    text-align: left;
+    text-align: center;
 }
+
+.afooter{
+    text-decoration: underline;
+}
+
+.copyright, .top a{
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    color: white;
+}
+
+
 
 .menuButton{
 

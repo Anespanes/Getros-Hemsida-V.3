@@ -7,54 +7,50 @@ function toggleMenu() {
 }
 
 
+function normalizeText(text) {
+    return text.toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/đ/g, "d");
+}
 
+function handleKeyUp() {
 
+    const s = window.event.target.value;
+    contentSearch(s);
 
+}
 
+function contentSearch(s) {
 
+    s = normalizeText(s);
 
+    const cards = document.querySelectorAll(".card");
+    const categories = document.querySelectorAll(".categorys");
 
-    function normalizeText(text) {
-        return text.toLowerCase()
-            .normalize("NFD")
-            .replace(/[\u0300-\u036f]/g, "")
-            .replace(/đ/g, "d");
-    }
+    cards.forEach(card => {
 
-    function handleKeyUp() {
+        const namn = normalizeText(card.querySelector("h2").innerText);
+        const text = normalizeText(card.querySelectorAll("p")[0].innerText);
+        const kategori = card.querySelector(".content").classList[1];
 
-        const s = window.event.target.value;
-        contentSearch(s);
+        if (s === "" || namn.startsWith(s) || text.startsWith(s) || kategori === s) {
+            card.classList.remove("hidden");
+        } else {
+            card.classList.add("hidden");
+        }
 
-    }
+    });
 
+    categories.forEach(category => {
 
-    function contentSearch(s) {
+        const namn = normalizeText(category.innerText);
 
-        s = normalizeText(s);
+        if (s === "" || namn.includes(s)) {
+            category.classList.remove("hidden");
+        } else {
+            category.classList.add("hidden");
+        }
 
-        const divs = document.querySelectorAll(".content");
-
-        divs.forEach(div => {
-
-            const h2 = normalizeText(div.children[0].innerText);
-            const p = normalizeText(div.children[1].innerText);
-
-            const categories = [...div.classList].slice(1).map(normalizeText);
-
-            const card = div.parentElement;
-
-            // Kolla om sökningen matchar en kategori
-            const categoryMatch = categories.includes(s);
-
-            // Kolla om sökningen matchar namn eller beskrivning
-            const textMatch = h2.startsWith(s) || p.startsWith(s);
-
-            if (s === "" || categoryMatch || textMatch) {
-                card.classList.remove("hidden");
-            } else {
-                card.classList.add("hidden");
-            }
-        });
-    }
-
+    });
+}
